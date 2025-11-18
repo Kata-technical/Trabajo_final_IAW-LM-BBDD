@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katafy 🤑🙏 - Login </title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <main class="login-contenedor">
+        <section class="bienvenida">
+            <h1>Bienvenido a Katafy</h1>
+            <p>La tienda online donde puedes comprar y vender productos de forma fácil y rápida.</p>
+            <p>Encuentra artículos a buen precio o vende tus propios productos.</p>
+        </section>
+
+        <section class="login">
+            <h2>Inicia sesión</h2>
+            <form method="post" action="../php/login.php" id="login-form">
+                <div class="logeo">
+                    <label for="username">Email:</label>
+                    <input type="email" id="email" name="email" required 
+                           placeholder="Tu email" autocomplete="username">
+                </div>
+                
+                <div class="logeo">
+                    <label for="password">Contraseña:</label>
+                    <input type="password" id="passwrd" name="passwrd"
+                           placeholder="Tu contraseña" autocomplete="current-password">
+                </div>
+
+                <input type="submit" class="boton-login" value="Iniciar">
+            </form>
+                
+                <div class="footer-formulario">
+                    <p>¿No tienes cuenta? <a href="registrarse.html" class="boton-registrarse">Regístrate aquí</a></p>
+                </div>
+                <div class="footer-formulario">
+                    <p>¿Quieres navegar como anónimo? <a href="home.php?invitado=1" class="boton-registrarse">Navegar</a></p>
+            </form>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>&copy; 2025 Katafy. Todos los derechos reservados.</p>
+        <p>Desarrollado por d.catalá</p>
+    </footer>
+</body>
+</html>
